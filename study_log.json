@@ -1,0 +1,27 @@
+[
+    {
+        "date": "24 Dec",
+        "topic": "Python setup & basics",
+        "minutes": 60
+    },
+    {
+        "date": "25 Dec",
+        "topic": "Lists and dictionaries",
+        "minutes": 45
+    },
+    {
+        "date": "26 Dec",
+        "topic": "JSON & file handling",
+        "minutes": 60
+    },
+    {
+        "date": "27 Dec",
+        "topic": "Review & practice",
+        "minutes": 90
+    },
+    {
+        "date": "28 Dec",
+        "topic": "Final project",
+        "minutes": 120
+    }
+]

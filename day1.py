@@ -11,3 +11,12 @@ def total_study_minutes(minutes_by_session):
 
 
 print(f"Total study time: {total_study_minutes(study_minutes)} minutes")
+
+oru_funny_list = ["chumma", "veruthe", "manasilakkan", 4, 5]
+
+def oru_funny():
+    print("This is a funny function!")
+
+print(oru_funny())  # Call the function to see the output
+print(oru_funny_list)  # Print the list to see its contents
+# print(oru_funny(oru_funny_list))  # Call the function again to see the output   
