@@ -31,6 +31,9 @@ session ends with code committed here.
 - `study_log.py` — study sessions as a list of dicts, weekly total via a
   function, persisted to JSON with graceful handling of a missing file.
 - `study_log.json` — the saved study log data.
+- weather.py — Day 5 script fetching live Bengaluru weather from the Open-Meteo REST API and handling HTTP/JSON/network failures.
+- eather_day6.py — Refactored reusable weather module returning structured readings for any latitude and longitude.
+- weather_cli.py — Command-line tool built with argparse to fetch weather for supported cities and append readings to weather_log.json.
 
 ## Run
 
@@ -38,6 +41,21 @@ session ends with code committed here.
 python3 day1.py
 python3 study_log.py
 ```
+
+How to Run the Weather CLI
+
+1. Install dependencies:bash
+pip install requests
+Use code with caution.
+2. Run for a specific city and log the result:bash
+python3 weather_cli.py --city cherukolpuzha --save
+Use code with caution.
+Example output:
+text
+Cherukolpuzha: 25.4 °C, humidity 78 %, wind 4.1 km/h
+Weather data saved to weather_log.json.
+Use code with caution.
+Copy code text to clipboard.
 
 ## Resource
 

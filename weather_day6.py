@@ -25,6 +25,7 @@ def get_weather(lat=12.9716, lon=77.5946, api_url=URL):
         units = data["current_units"]
 
         return {
+            "cityname": "Bengaluru" if (lat, lon) == (12.9716, 77.5946) else "Cherukolpuzha" if (lat, lon) == (9.3678, 76.7367) else "Unknown",
             "time": current["time"],
             "temperature": f"{current['temperature_2m']} {units['temperature_2m']}",
             "humidity": f"{current['relative_humidity_2m']} {units['relative_humidity_2m']}",

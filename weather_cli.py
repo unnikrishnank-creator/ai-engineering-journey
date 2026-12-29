@@ -12,7 +12,7 @@ LOG_FILE = "weather_log.json"
 
 CITY_COORDINATES = {
     "bengaluru": (12.9716, 77.5946),
-    "cherukolpuzha": (8.4863, 76.9522),
+    "cherukolpuzha": (9.3678, 76.7367),
     "kochi": (9.9312, 76.2673)
 }           
 
@@ -40,12 +40,20 @@ def main():
     weather_data = get_weather(lat, lon)
 
     if weather_data:
+        print(f"\n--- Weather Report for {args.city.capitalize()} ---")
         print(f"{args.city.capitalize()} Weather ({weather_data['time']}):")
         print(f"Temperature: {weather_data['temperature']}")
         print(f"Relative Humidity: {weather_data['humidity']}")
         print(f"Wind Speed: {weather_data['wind_speed']}")
 
         if args.save:
+            weather_data = {
+                "cityname": args.city.capitalize(),
+                "time": weather_data["time"],
+                "temperature": weather_data["temperature"],
+                "humidity": weather_data["humidity"],
+                "wind_speed": weather_data["wind_speed"]
+            }
             append_to_log(weather_data)
             print(f"Weather data saved to {LOG_FILE}.")
     else:
