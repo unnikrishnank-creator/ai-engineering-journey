@@ -1,0 +1,14 @@
+[
+    {
+        "time": "2026-12-29T22:30",
+        "temperature": "28.2 \u00b0C",
+        "humidity": "84 %",
+        "wind_speed": "0.0 km/h"
+    },
+    {
+        "time": "2026-12-29T22:45",
+        "temperature": "20.9 \u00b0C",
+        "humidity": "88 %",
+        "wind_speed": "12.6 km/h"
+    }
+]
