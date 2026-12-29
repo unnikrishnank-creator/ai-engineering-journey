@@ -12,7 +12,8 @@ LOG_FILE = "weather_log.json"
 
 CITY_COORDINATES = {
     "bengaluru": (12.9716, 77.5946),
-    "cherukolpuzha": (8.4863, 76.9522)
+    "cherukolpuzha": (8.4863, 76.9522),
+    "kochi": (9.9312, 76.2673)
 }           
 
 def append_to_log(entry, filename=LOG_FILE):
